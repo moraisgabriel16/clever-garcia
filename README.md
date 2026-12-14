@@ -4,11 +4,17 @@ Página de apresentação e credenciamento de representantes do Consórcio Gazin
 
 ## Conteúdo
 
-- Site responsivo em HTML, CSS e JavaScript.
-- Catálogo de sete segmentos com Splide.
-- Ícones Lucide.
+- Site responsivo em HTML, CSS e JavaScript, sem build.
+- Seções: parceria, como funciona (passo a passo do credenciamento), sete segmentos em carrossel Splide (cards renderizados no HTML), materiais, apresentação em PDF, perguntas frequentes (com dados estruturados FAQPage) e formulário de contato.
+- Ícones SVG inline no HTML (sem biblioteca de ícones).
+- CTAs de WhatsApp com `href` real no HTML: funcionam mesmo sem JavaScript. O número publicado fica nos hrefs do `dist/index.html`/`dist/404.html` e na constante `phone` do `dist/app.js` — ao trocar o número, atualize os dois lugares.
 - Formulário que prepara uma mensagem no WhatsApp; nenhum cadastro é armazenado no site.
-- Apresentação em PDF para download.
+- SEO/compartilhamento: canonical, Open Graph/Twitter Card, `robots.txt`, `sitemap.xml`, favicon SVG e manifest.
+- Headers de segurança e cache configurados no `vercel.json`; página `dist/404.html` com a marca.
+
+## Analytics
+
+O `dist/app.js` já mede os eventos `clique_whatsapp` (com a posição do botão), `download_pdf`, `abrir_pdf` e `envio_formulario`, registrando em `window.dataLayer`. Para ativar o Google Analytics 4, cole o ID de medição (`G-XXXXXXXXXX`) na constante `GA4_MEASUREMENT_ID` no topo do `dist/app.js` e publique. Enquanto o ID estiver vazio, nenhum script externo é carregado e nenhum cookie é criado.
 
 ## Executar localmente
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.clevergarciagazin.com.br/sitemap.xml
