@@ -1,6 +1,6 @@
 # Clever Garcia · Consórcio Gazin
 
-Página de apresentação e credenciamento de representantes do Consórcio Gazin no Nordeste, com contato direto com Clever Garcia.
+Página de apresentação e credenciamento de representantes do Consórcio Gazin, com foco na Bahia (base em Ilhéus) e contato direto com Clever Garcia. Fatos confirmados por ele em 2026-12-15: WhatsApp (34) 99301-6633, e-mail clever.gazin@gmail.com, atendimento em horário comercial, sem endereço físico (área de atendimento: Bahia), requisitos de CNPJ e ser do ramo, sem investimento inicial, comissão compatível com o mercado (detalhes na conversa, sem percentual publicado), representante pode vender para todo o Brasil e trabalhar de casa.
 
 ## Conteúdo
 

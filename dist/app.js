@@ -29,7 +29,7 @@ if (GA4_MEASUREMENT_ID) {
 
 /* Número de WhatsApp publicado no site (fonte única no JS;
    os hrefs do HTML já trazem o mesmo número para funcionar sem JS). */
-const phone = 'https://wa.me/553493016633';
+const phone = 'https://wa.me/5534993016633';
 const defaultMessage = 'Olá, Clever! Tenho interesse em ser representante do Consórcio Gazin. Gostaria de conhecer o credenciamento.';
 
 /* Aprimoramento progressivo: garante href/target/rel e mede o clique. */
