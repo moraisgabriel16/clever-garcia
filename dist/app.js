@@ -1,13 +1,13 @@
 'use strict';
 /* ============================================================
    CONFIGURAÇÃO DE ANALYTICS
-   Para ativar o Google Analytics 4, cole o ID de medição
-   (formato G-XXXXXXXXXX) entre as aspas abaixo e publique.
-   Enquanto estiver vazio, nenhum script externo é carregado,
-   nenhum cookie é criado e nenhuma chamada de rede é feita;
-   os eventos apenas ficam registrados em window.dataLayer.
+   Google Analytics 4 ativo (propriedade "Clever Garcia Gazin",
+   ativado em 2026-12-15). O ID de medição é público.
+   Para desativar, esvazie a constante abaixo e publique:
+   nenhum script externo será carregado e os eventos apenas
+   ficarão registrados em window.dataLayer.
    ============================================================ */
-const GA4_MEASUREMENT_ID = '';
+const GA4_MEASUREMENT_ID = 'G-ZH2CWHM367';
 
 window.dataLayer = window.dataLayer || [];
 function track(eventName, params) {

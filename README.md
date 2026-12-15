@@ -14,7 +14,7 @@ Página de apresentação e credenciamento de representantes do Consórcio Gazin
 
 ## Analytics
 
-O `dist/app.js` já mede os eventos `clique_whatsapp` (com a posição do botão), `download_pdf`, `abrir_pdf` e `envio_formulario`, registrando em `window.dataLayer`. Para ativar o Google Analytics 4, cole o ID de medição (`G-XXXXXXXXXX`) na constante `GA4_MEASUREMENT_ID` no topo do `dist/app.js` e publique. Enquanto o ID estiver vazio, nenhum script externo é carregado e nenhum cookie é criado.
+O `dist/app.js` mede os eventos `clique_whatsapp` (com a posição do botão), `download_pdf`, `abrir_pdf` e `envio_formulario`, registrando em `window.dataLayer` e enviando ao Google Analytics 4 (propriedade "Clever Garcia Gazin", ID de medição público `G-ZH2CWHM367`, ativado em 2026-12-15). O ID fica na constante `GA4_MEASUREMENT_ID` no topo do `dist/app.js`; para desativar, esvazie a constante e publique — nenhum script externo será carregado. A verificação do Google Search Console (propriedade de prefixo de URL) usa a meta `google-site-verification` no `<head>` do `dist/index.html`; não a remova.
 
 ## Executar localmente
 
